@@ -1,0 +1,3 @@
+# Local testing only: copy to .dev.vars, then run `pnpm build` and `pnpm dlx wrangler dev`.
+# ENQUIRY_TO comes from wrangler.jsonc, so only the secret is needed here.
+RESEND_API_KEY=re_xxxxxxxxxxxx
