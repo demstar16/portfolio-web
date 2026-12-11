@@ -1,6 +1,9 @@
+import About from "./components/About";
 import Hero from "./components/Hero";
 import Nav from "./components/Nav";
+import { useReveal } from "./hooks/useReveal";
 export default function App() {
+  useReveal();
   return (
     <>
       <a className="skip-link" href="#main">
@@ -10,6 +13,7 @@ export default function App() {
       <Nav />
       <main id="main">
         <Hero />
+        <About />
       </main>
     </>
   );

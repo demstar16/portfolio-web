@@ -454,3 +454,105 @@ main {
   text-align: center;
 }
 
+/* ==========================================================================
+   Sections
+   ========================================================================== */
+.section {
+  padding-block: clamp(4.5rem, 10vw, 8rem);
+}
+.section-head {
+  margin-bottom: 2.75rem;
+}
+.section-path {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--faint);
+}
+.section-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 0.35rem;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+.section-head h2::after {
+  content: "";
+  flex: 1;
+  max-width: 280px;
+  height: 1px;
+  background: linear-gradient(to right, var(--line-strong), transparent);
+}
+.section-intro {
+  max-width: 40rem;
+  margin: -1.5rem 0 2.5rem;
+  color: var(--muted);
+}
+.label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--faint);
+  margin-bottom: 0.9rem;
+}
+
+/* About */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+.about-copy p {
+  color: var(--muted);
+  font-size: 1.06rem;
+}
+.about-copy p + p {
+  margin-top: 1.1rem;
+}
+.about-side {
+  padding: 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  align-self: start;
+}
+.about-side .label + * {
+  margin-bottom: 1.75rem;
+}
+.edu {
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--mint);
+}
+.edu-school {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+.edu-degree {
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.edu-detail {
+  margin-top: 0.3rem;
+  color: var(--mint);
+  font-size: 0.75rem;
+}
+.certs li {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.certs li + li {
+  margin-top: 1rem;
+}
+.certs img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+}
+
