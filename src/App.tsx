@@ -1,10 +1,12 @@
 import About from "./components/About";
+import Contact from "./components/Contact";
 import Experience from "./components/Experience";
 import Hero from "./components/Hero";
 import Nav from "./components/Nav";
 import Projects from "./components/Projects";
 import Shelf from "./components/Shelf";
 import { useReveal } from "./hooks/useReveal";
+
 export default function App() {
   useReveal();
   return (
@@ -20,6 +22,7 @@ export default function App() {
         <Experience />
         <Projects />
         <Shelf />
+        <Contact />
       </main>
     </>
   );

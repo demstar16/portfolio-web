@@ -1100,3 +1100,187 @@ main {
   color: var(--muted);
 }
 
+/* ==========================================================================
+   Contact
+   ========================================================================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+.contact-heading {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+.offers {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1.25rem;
+}
+.offers li {
+  display: flex;
+  gap: 1rem;
+}
+.offers .mono {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 8px;
+  border: 1px solid rgba(57, 255, 197, 0.35);
+  font-size: 0.8rem;
+}
+.offers h4 {
+  font-size: 1rem;
+}
+.offers p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.contact-direct {
+  margin-top: 2rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.contact-direct a {
+  color: var(--mint);
+  border-bottom: 1px solid rgba(57, 255, 197, 0.4);
+  word-break: break-all;
+}
+
+.contact-form-wrap {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-radius: 18px;
+  border: 1px solid var(--line-strong);
+  background:
+    linear-gradient(var(--bg-2), var(--bg-2)) padding-box,
+    linear-gradient(135deg, rgba(57, 255, 197, 0.5), rgba(255, 95, 180, 0.4)) border-box;
+  border-color: transparent;
+}
+.form {
+  display: grid;
+  gap: 1.2rem;
+}
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.field {
+  display: grid;
+  gap: 0.4rem;
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.field > span,
+.field legend {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  padding: 0;
+  margin-bottom: 0.4rem;
+}
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: rgba(7, 11, 26, 0.7);
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.field textarea {
+  resize: vertical;
+}
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--mint);
+  box-shadow: 0 0 0 3px var(--mint-dim);
+}
+.field [aria-invalid="true"] {
+  border-color: var(--pink);
+}
+.field small,
+.form-error {
+  color: var(--pink);
+  font-size: 0.8rem;
+}
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.pill {
+  position: relative;
+}
+.pill input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.pill span {
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  font-size: 0.82rem;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.pill span:hover {
+  color: var(--ink);
+}
+.pill input:checked + span {
+  background: var(--mint);
+  border-color: var(--mint);
+  color: #04140f;
+  font-weight: 600;
+}
+.pill input:focus-visible + span {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+.hp {
+  position: absolute;
+  left: -9999px;
+}
+.form-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.sent {
+  padding: 2rem 0.5rem;
+  text-align: center;
+}
+.sent h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 2rem;
+  margin: 0.4rem 0;
+}
+
+.footer {
+  margin-top: clamp(5rem, 10vw, 7rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.75rem;
+}
+
