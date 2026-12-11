@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Dempsey Thompson - Resume</title>
+<meta name="author" content="Dempsey Thompson" />
+<style>
+  @page { size: A4; margin: 13mm 16mm 12mm; }
+  :root { --navy: #1c2b4a; --accent: #3577a3; --ink: #222; --muted: #6b7180; --rule: #3577a3; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Helvetica, Arial, sans-serif; color: var(--ink); font-size: 9.4pt; line-height: 1.33; }
+  h1 { font-size: 25pt; color: var(--navy); line-height: 1.05; letter-spacing: -0.2pt; }
+  .tagline { color: var(--accent); font-weight: bold; font-size: 11.5pt; margin-top: 2pt; }
+  .contact { color: var(--muted); font-size: 9.4pt; margin-top: 2pt; }
+  .contact a { color: var(--accent); text-decoration: none; }
+  h2 { font-size: 11pt; color: var(--navy); text-transform: uppercase; letter-spacing: 0.2pt; border-bottom: 0.8pt solid var(--rule); padding-bottom: 2pt; margin: 10pt 0 4pt; }
+  p.profile { text-align: left; }
+  .role { margin-top: 6pt; }
+  .role-head, .meta { break-after: avoid; }
+  li { break-inside: avoid; }
+  .role-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .role-title { font-weight: bold; font-size: 10pt; color: var(--navy); }
+  .role-title .co { color: var(--accent); }
+  .date { font-weight: bold; color: var(--muted); font-size: 9pt; white-space: nowrap; }
+  .meta { font-style: italic; color: var(--muted); font-size: 8.9pt; }
+  .group { margin-top: 8pt; }
+  .group-head { font-weight: bold; font-size: 10.5pt; color: var(--navy); }
+  .group-head .co { color: var(--accent); }
+  .group .role { margin-left: 9pt; padding-left: 8pt; border-left: 1pt solid #c9d6e2; }
+  ul { margin: 2pt 0 0 13pt; }
+  li { margin-top: 1.5pt; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 2.2pt 0; border-bottom: 0.5pt solid #dde3ea; vertical-align: top; }
+  td:first-child { width: 22%; font-weight: bold; color: var(--navy); }
+  .small { color: var(--muted); margin-top: 6pt; }
+</style>
+</head>
+<body>
+  <h1>Dempsey Thompson</h1>
+  <p class="tagline">Software Engineer | Cloud (AWS &amp; Azure) · AI Solutions · Full-Stack</p>
+  <p class="contact">Sydney, NSW · dcthompson02@gmail.com · <a href="https://www.d-sons.com">www.d-sons.com</a> · Australian Citizen</p>
+
+  <h2>Profile</h2>
+  <p class="profile">Software Engineer with nearly three years of experience delivering cloud, AI and full-stack solutions for enterprise clients in Australia and the UK, plus full-stack builds for small businesses. Strongest in TypeScript, React and AWS (Lambda, API Gateway, DynamoDB, CDK), with hands-on delivery of AI solutions on Copilot Studio and Azure AI Foundry. Comfortable owning delivery end to end, from architecture and estimates through to client demos and handover. Delivered a canvas app adopted by 2,000+ users and helped turn a failing project around.</p>
+
+  <h2>Experience</h2>
+
+  <div class="role">
+    <div class="role-head"><span class="role-title">Freelance Web and Software Developer <span class="co">| Sole Trader (self-employed)</span></span><span class="date">Jan 2026 – Present</span></div>
+    <ul>
+      <li>Design, build and host websites and custom full-stack applications for small-business clients using React, TypeScript, Node.js, AWS and Vercel.</li>
+      <li>For a commercial cleaning-equipment supplier, delivered a service-scheduling app (React front end; Lambda, RDS PostgreSQL and Cognito back end, defined in CloudFormation), a machine-recommendation calculator (Node.js API on AWS EC2, Next.js front end on Vercel) and the company website, and maintain all three in production.</li>
+      <li>Designed and built the website for a hospitality business.</li>
+    </ul>
+  </div>
+
+  <div class="group">
+    <div class="role-head"><span class="group-head"><span class="co">Rmkble</span></span></div>
+    <p class="meta">Perth, WA · Consulting group; roles across two of its businesses, JourneyOne and EvergreenOps</p>
+
+    <div class="role">
+      <div class="role-head"><span class="role-title">Software Engineer <span class="co">| JourneyOne</span></span><span class="date">Jun 2026 – Oct 2026</span></div>
+      <p class="meta">Business and technology consultancy delivering strategy, data, AI and automation programs across industries</p>
+      <ul>
+        <li>Designed and built enterprise AI solutions on Copilot Studio, Microsoft 365 Agent Builder (declarative agents), Azure AI Foundry, Azure AI Search and Azure AI Content Understanding, including an obligations-extraction workflow with tuned prompts and structured outputs, fed from SharePoint via Power Automate.</li>
+        <li>Led proof-of-concept architecture and the trade-offs behind it (deterministic vs agentic; Copilot Studio vs AI Builder vs Azure AI Foundry), covering cost, licensing and data governance, and presented to client stakeholders to secure <span style="white-space:nowrap">buy-in</span>.</li>
+        <li>Delivered work on a serverless quantum computing hub on Amazon Braket (Lambda, API Gateway, DynamoDB, CloudWatch, AWS CDK), governed across multiple accounts with AWS Landing Zone Accelerator.</li>
+        <li>Built cost and budgeting controls, least-privilege IAM personas, DynamoDB-to-S3 data archiving and a test environment on the latest Landing Zone Accelerator release; validated documentation and runbooks against the live system.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head"><span class="role-title">Power Platform Developer <span class="co">| EvergreenOps</span></span><span class="date">Feb 2025 – Aug 2025</span></div>
+      <p class="meta">Managed services consultancy solving business process problems with the Microsoft ecosystem</p>
+      <ul>
+        <li>Architected the foundations of a model-driven app and its Power Automate flows, setting conventions for flow patterns and naming.</li>
+        <li>Implemented an Entra ID-only access model applied automatically across the solution, improving security, maintainability and scalability.</li>
+        <li>Automated notifications and the creation and removal of user tasks from business process flow stage changes; built custom deep linking in a canvas app.</li>
+        <li>Closed a significant security vulnerability by decommissioning a high-risk, over-privileged account.</li>
+        <li>Triaged and resolved support issues in ManageEngine and ran requirements and Agile demo sessions, explaining issues to stakeholders with clear diagrams.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head"><span class="role-title">Software Developer <span class="co">| JourneyOne</span></span><span class="date">Nov 2024 – Feb 2025</span></div>
+      <p class="meta">Promoted from the graduate program</p>
+      <ul>
+        <li>Built features in React, JavaScript and TypeScript for the Jibility product, working in Jira and GitLab with regular two-way code reviews.</li>
+        <li>Implemented i18n-driven customisation of hard-coded roadmap step names across a large codebase, a <span style="white-space:nowrap">client-requested</span> feature that helped win new clients.</li>
+        <li>Rebuilt the product's theming from Figma wireframes using Material UI, earning strong positive feedback.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head"><span class="role-title">Graduate Software Developer <span class="co">| JourneyOne</span></span><span class="date">Feb 2024 – Nov 2024</span></div>
+      <ul>
+        <li>Completed an intensive graduate program: TDD workshops, SICP, Clean Architecture and Domain-Driven Design study groups, and monthly lightning talks on the JavaScript runtime, bundlers and penetration testing.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="role">
+    <div class="role-head"><span class="role-title">Power Platform Developer <span class="co">| Ingentive</span></span><span class="date">Nov 2025 – May 2026</span></div>
+    <p class="meta">London, UK · Microsoft Inner Circle partner and AI-first consultancy delivering Microsoft solutions across the UK</p>
+    <ul>
+      <li>Delivered a Power Apps canvas app end to end, with a model-driven admin app and Dataverse back end, adopted by 2,000+ users with minimal issues.</li>
+      <li>Helped turn a failing project around to successful delivery while keeping a healthy client relationship.</li>
+      <li>Designed a Dataverse security model (roles, teams, security groups) managed from a single point in Entra ID, and coached the client to own it.</li>
+      <li>Built Dataflows to keep third-party data in sync and interactive Power BI dashboards for senior management; managed releases through ALM pipelines.</li>
+      <li>Led client demonstrations and workshops; produced wireframes, solution architecture, test scripts, deployment guides and estimates.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head"><span class="role-title">Software Intern <span class="co">| GeneS</span></span><span class="date">Dec 2021 – Apr 2022</span></div>
+    <p class="meta">Perth, WA (remote) · Bioinformatics company using DNA analysis to guide medication prescribing</p>
+    <ul>
+      <li>Migrated Python functions to Rust to improve runtime performance, researching libraries and documenting the work in a fully remote team.</li>
+    </ul>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <table>
+    <tr><td>Languages</td><td>TypeScript, JavaScript, Python, SQL, Bash, HTML/CSS, Power Fx, C, Rust</td></tr>
+    <tr><td>Front end</td><td>React, Redux, Next.js, Material UI, Tailwind CSS, Vite, Storybook</td></tr>
+    <tr><td>Back end and data</td><td>Node.js, Express, REST APIs, PostgreSQL, DynamoDB, MongoDB, JWT, NGINX</td></tr>
+    <tr><td>AWS</td><td>Lambda, API Gateway, DynamoDB, S3, EC2, RDS, Cognito, IAM, CloudWatch, CDK, CloudFormation, Landing Zone Accelerator, Amazon Braket</td></tr>
+    <tr><td>AI and agents</td><td>Copilot Studio, Microsoft 365 Agent Builder, Azure AI Foundry, Azure AI Search, Azure AI Content Understanding, agentic development (Claude Code)</td></tr>
+    <tr><td>Microsoft</td><td>Power Apps, Power Automate, Power BI, Dataverse, Dataflows, SharePoint, Dynamics 365, Entra ID, Microsoft Graph, Logic Apps, Fabric</td></tr>
+    <tr><td>DevOps and testing</td><td>Git, GitHub Actions, GitLab, Azure DevOps, Docker, Linux, ALM pipelines, Jest, Vitest, TDD, Agile/Scrum</td></tr>
+  </table>
+
+  <h2>Education and Certifications</h2>
+  <p>Bachelor of Science, Computer Science and Software Engineering — The University of Western Australia · WAM 70</p>
+  <p>AWS Certified Cloud Practitioner (CLF-C02) · Microsoft Azure Fundamentals (AZ-900)</p>
+  <p class="small">Referees available on request.</p>
+</body>
+</html>
