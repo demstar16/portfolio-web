@@ -556,3 +556,108 @@ main {
   object-fit: contain;
 }
 
+/* Experience */
+.xp {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 2.5rem;
+  min-height: 26rem;
+}
+.xp-tabs {
+  display: flex;
+  flex-direction: column;
+  border-left: 2px solid var(--line);
+  align-self: start;
+}
+.xp-tab {
+  position: relative;
+  padding: 0.8rem 1.25rem;
+  margin-left: -2px;
+  border: 0;
+  border-left: 2px solid transparent;
+  background: none;
+  text-align: left;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--muted);
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    background 0.2s,
+    border-color 0.25s;
+}
+.xp-tab:hover {
+  color: var(--mint);
+  background: var(--mint-dim);
+}
+.xp-tab.is-active {
+  color: var(--mint);
+  border-left-color: var(--mint);
+  background: var(--mint-dim);
+}
+.xp-panel {
+  animation: fadeUp 0.45s var(--ease);
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.xp-company {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.xp-blurb {
+  color: var(--faint);
+  font-size: 0.92rem;
+  margin-top: 0.2rem;
+}
+.xp-roles {
+  margin-top: 1.6rem;
+}
+.xp-role + .xp-role {
+  margin-top: 2rem;
+}
+.xp-roles.is-timeline .xp-role {
+  position: relative;
+  padding-left: 1.5rem;
+  border-left: 1px dashed var(--line-strong);
+}
+.xp-roles.is-timeline .xp-role::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 0.45rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--pink);
+}
+.xp-roles.is-timeline .xp-role:first-child::before {
+  background: var(--pink);
+}
+.xp-org {
+  font-size: 0.72rem;
+  color: var(--pink);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.1rem;
+}
+.xp-role-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.75rem;
+}
+.xp-role-head h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.xp-role-head .mono {
+  font-size: 0.78rem;
+}
+
