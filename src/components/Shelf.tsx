@@ -2,6 +2,18 @@ import { useState, type CSSProperties } from "react";
 import { shelf } from "../content";
 import SectionHead from "./SectionHead";
 
+/** "Robert C. Martin" -> "R. C. Martin"; single names ("Abelson") stay as they are. */
+const shortAuthor = (author: string) =>
+  author
+    .split(" & ")
+    .map((name) => {
+      const parts = name.trim().split(/\s+/);
+      if (parts.length < 2) return name;
+      const last = parts.pop();
+      return [...parts.map((p) => `${p[0]}.`), last].join(" ");
+    })
+    .join(" & ");
+
 export default function Shelf() {
   const [open, setOpen] = useState(0);
   const book = shelf[open];
@@ -27,7 +39,7 @@ export default function Shelf() {
               onClick={() => setOpen(i)}
             >
               <span className="spine-title">{b.short}</span>
-              <span className="spine-author">{b.author}</span>
+              <span className="spine-author">{b.kind === "Wargame" ? b.author : shortAuthor(b.author)}</span>
             </button>
           ))}
           <div className="shelf-plant" aria-hidden="true">
